@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "title": "Fuma Beyaz Sneaker",
+    "category": "Ayakkabı",
+    "description": "Günlük kullanım",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 2,
+    "title": "Retro Lacivert Ayakkabı",
+    "category": "Ayakkabı",
+    "description": "Şehir stili",
+    "price": 1899,
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 3,
+    "title": "Koşu Spor Ayakkabısı",
+    "category": "Spor",
+    "description": "Hafif ve esnek",
+    "price": 2199,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 4,
+    "title": "Bej Günlük Sneaker",
+    "category": "Ayakkabı",
+    "description": "Yumuşak taban",
+    "price": 1699,
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 5,
+    "title": "Siyah Spor Çanta",
+    "category": "Aksesuar",
+    "description": "Su geçirmez kumaş",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 6,
+    "title": "Günlük Sırt Çantası",
+    "category": "Aksesuar",
+    "description": "Laptop bölmeli",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 7,
+    "title": "Premium Kulaklık",
+    "category": "Elektronik",
+    "description": "Aktif gürültü engelleme",
+    "price": 3499,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 8,
+    "title": "Akıllı Saat",
+    "category": "Elektronik",
+    "description": "Aktivite takibi",
+    "price": 4999,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 9,
+    "title": "Minimal Masa Lambası",
+    "category": "Ev",
+    "description": "Ayarlanabilir ışık",
+    "price": 1099,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 10,
+    "title": "Seramik Kahve Fincanı",
+    "category": "Ev",
+    "description": "El yapımı görünüm",
+    "price": 449,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 11,
+    "title": "Yoga Matı",
+    "category": "Spor",
+    "description": "Kaymaz yüzey",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 12,
+    "title": "Paslanmaz Su Şişesi",
+    "category": "Spor",
+    "description": "12 saat soğuk tutar",
+    "price": 649,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 13,
+    "title": "Klasik Güneş Gözlüğü",
+    "category": "Aksesuar",
+    "description": "UV400 koruma",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 14,
+    "title": "Deri Cüzdan",
+    "category": "Aksesuar",
+    "description": "İnce ve ergonomik",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 15,
+    "title": "Bluetooth Hoparlör",
+    "category": "Elektronik",
+    "description": "Taşınabilir ses",
+    "price": 1599,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  },
+  {
+    "id": 16,
+    "title": "Dokulu Balkon Sandalye",
+    "category": "Ev",
+    "description": "İç ve dış mekan",
+    "price": 2799,
+    "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=85",
+    "count": 0
+  }
+]
