@@ -4,7 +4,6 @@ import data from "../data/products.json";
 const initialState = {
   products: data,
   basket: [],
-  basketTotalAmount: 0,
 };
 
 export const productSlice = createSlice({
@@ -42,14 +41,8 @@ export const productSlice = createSlice({
         ];
       }
     },
-    calculate: (state) => {
-      state.basketTotalAmount = state.basket.reduce(
-        (total, item) => total + item.price * item.count,
-        0
-      );
-    },
   },
 });
 
-export const { addProduct, removeProduct, calculate } = productSlice.actions;
+export const { addProduct, removeProduct } = productSlice.actions;
 export default productSlice.reducer;

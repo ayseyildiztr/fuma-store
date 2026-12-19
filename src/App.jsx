@@ -23,7 +23,7 @@ function App() {
   const basketCount = basket.reduce((sum, item) => sum + item.count, 0);
 
   return (
-    <div className="app-shell">
+    <div className="app-shell" id="top">
       <Header
         basketCount={basketCount}
         query={query}
@@ -31,30 +31,55 @@ function App() {
       />
 
       <main className="page-container">
-        <section className="hero">
-          <div>
-            <span className="eyebrow">Yeni koleksiyon</span>
-            <h1>Günlük hayatın<br />ihtiyaçları.</h1>
+        <section className="hero" aria-labelledby="hero-title">
+          <div className="hero-content">
+            <span className="eyebrow">
+              <span className="eyebrow-dot" aria-hidden="true" />
+              Fuma seçkisi · 2026
+            </span>
+            <h1 id="hero-title">
+              İyi yaşamın
+              <br />
+              <span>iyi seçimleri.</span>
+            </h1>
+            <p>Her gün kullandığın şeylerde kaliteyi ve iyi tasarımı keşfet.</p>
+            <a className="hero-link" href="#urunler">
+              Koleksiyonu keşfet <span aria-hidden="true">↘</span>
+            </a>
           </div>
-          <p>Kaliteyi, konforu ve iyi tasarımı tek bir yerde buluşturduk.</p>
+          <div className="hero-showcase" aria-hidden="true">
+            <span className="showcase-orbit" />
+            <span className="showcase-wordmark">FUMA</span>
+            <div className="showcase-note">
+              <span>DAILY ESSENTIALS</span>
+              <strong>
+                Seç, tamamla,
+                <br />
+                günün tadını çıkar.
+              </strong>
+            </div>
+          </div>
         </section>
 
         <div className="shop-layout">
-          <section className="catalog" aria-label="Ürün kataloğu">
+          <section className="catalog" id="urunler" aria-labelledby="catalog-title">
             <div className="section-heading">
               <div>
                 <span className="section-kicker">Mağaza</span>
-                <h2>Öne çıkan ürünler</h2>
+                <h2 id="catalog-title">Günlük favoriler</h2>
               </div>
-              <span className="result-count">{visibleProducts.length} ürün</span>
+              <span className="result-count" aria-live="polite">
+                {visibleProducts.length} ürün
+              </span>
             </div>
 
-            <div className="category-list" aria-label="Kategoriler">
+            <div className="category-list" role="group" aria-label="Kategoriye göre filtrele">
               {categories.map((item) => (
                 <button
                   type="button"
                   key={item}
                   className={category === item ? "category-button active" : "category-button"}
+                  aria-pressed={category === item}
                   onClick={() => setCategory(item)}
                 >
                   {item}
@@ -71,7 +96,13 @@ function App() {
             ) : (
               <div className="empty-search">
                 <span>Aradığınız ürünü bulamadık.</span>
-                <button type="button" onClick={() => setQuery("")}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setQuery("");
+                    setCategory("Tümü");
+                  }}
+                >
                   Filtreyi temizle
                 </button>
               </div>
@@ -81,6 +112,17 @@ function App() {
           <Basket />
         </div>
       </main>
+
+      <footer className="site-footer">
+        <a className="footer-brand" href="#top">
+          <span className="brand-mark">F</span>
+          <span>FUMA</span>
+        </a>
+        <span>Günlük hayatın iyi seçimleri.</span>
+        <a className="back-to-top" href="#top">
+          Yukarı dön <span aria-hidden="true">↑</span>
+        </a>
+      </footer>
     </div>
   );
 }

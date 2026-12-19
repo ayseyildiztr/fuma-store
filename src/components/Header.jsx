@@ -4,7 +4,7 @@ function Header({ basketCount, query, onQueryChange }) {
   return (
     <header className="header">
       <div className="header-inner">
-        <a className="brand" href="#" aria-label="Fuma ana sayfa">
+        <a className="brand" href="#top" aria-label="Fuma ana sayfa">
           <span className="brand-mark">F</span>
           <span>FUMA</span>
         </a>
@@ -16,14 +16,15 @@ function Header({ basketCount, query, onQueryChange }) {
           <input
             type="search"
             placeholder="Ürün ara"
+            aria-label="Ürünlerde ara"
             value={query}
             onChange={(event) => onQueryChange(event.target.value)}
           />
         </label>
 
-        <a className="cart-link" href="#sepet">
+        <a className="cart-link" href="#sepet" aria-label={`Sepetim, ${basketCount} ürün`}>
           <span>Sepet</span>
-          <span className="cart-count">{basketCount}</span>
+          <span className="cart-count" aria-hidden="true">{basketCount}</span>
         </a>
       </div>
     </header>

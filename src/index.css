@@ -1,9 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap");
 
 :root {
+  --color-ink: #17201b;
+  --color-background: #f4f5f0;
+  --color-border: rgba(23, 32, 27, 0.1);
+  --color-muted: #858b84;
+  --color-accent: #a96143;
   font-family: "DM Sans", sans-serif;
-  color: #17201b;
-  background: #f4f5f0;
+  color: var(--color-ink);
+  background: var(--color-background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -25,4 +30,14 @@ input {
 
 button {
   cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(169, 97, 67, 0.5);
+  outline-offset: 3px;
+}
+
+html {
+  scroll-behavior: smooth;
 }

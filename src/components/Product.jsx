@@ -21,7 +21,7 @@ function Product({ product }) {
     <article className="product-card">
       <div className="product-image-wrap">
         <span className="product-badge">{category}</span>
-        <img src={image} alt={title} className="product-image" />
+        <img src={image} alt={title} className="product-image" loading="lazy" />
       </div>
       <div className="product-info">
         <div>
@@ -33,10 +33,15 @@ function Product({ product }) {
         </strong>
       </div>
       <div className="quantity-control" aria-label={`${title} adet seçimi`}>
-        <button type="button" onClick={handleRemoveProduct} disabled={quantity === 0} aria-label={`${title} adet azalt`}>
+        <button
+          type="button"
+          onClick={handleRemoveProduct}
+          disabled={quantity === 0}
+          aria-label={`${title} adet azalt`}
+        >
           −
         </button>
-        <span>{quantity}</span>
+        <span aria-live="polite" aria-atomic="true">{quantity}</span>
         <button type="button" onClick={handleAddProduct} aria-label={`${title} sepete ekle`}>
           +
         </button>
